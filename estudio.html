@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Altura Cowork - Hero</title>
+
+  <!-- Google Fonts: Poppins (400, 500, 600, 700) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Poppins', 'sans-serif'],
+          },
+          colors: {
+            bg: 'var(--color-bg)',
+            surface: 'var(--color-surface)',
+            footer: 'var(--color-footer)',
+            accent: 'var(--color-accent)',
+            textMain: 'var(--color-text)',
+            muted: 'var(--color-muted)',
+            onAccent: 'var(--color-on-accent)',
+            error: 'var(--color-error)',
+          },
+          borderRadius: {
+            pill: '999px',
+            card: '20px',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --color-bg: #0F1720;
+      --color-surface: #1A2535;
+      --color-footer: #131D2A;
+      --color-accent: #FFB347;
+      --color-text: #FFFFFF;
+      --color-muted: #94A3B8;
+      --color-on-accent: #0F1720;
+      --color-error: #FF6B6B;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--color-bg);
+      color: var(--color-text);
+    }
+  </style>
+</head>
+<body class="bg-bg text-text font-sans antialiased">
+
+  <!-- BARRA DE MENÚ SUPERIOR -->
+  <header class="w-full bg-bg border-b border-white/5">
+    <nav class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between" aria-label="Navegación principal">
+      
+      <!-- Marca -->
+      <a href="#inicio" class="flex items-baseline gap-1.5">
+        <span class="text-xl font-bold tracking-tight text-textMain">Altura</span>
+        <span class="text-xs font-semibold text-accent tracking-wide">Cowork</span>
+      </a>
+
+      <!-- Enlaces de navegación -->
+      <ul class="hidden md:flex items-center gap-8 text-sm font-medium text-muted">
+        <li><a href="#inicio" class="hover:text-textMain transition-colors">Inicio</a></li>
+        <li><a href="#nosotros" class="hover:text-textMain transition-colors">Nosotros</a></li>
+        <li><a href="#espacios" class="hover:text-textMain transition-colors">Espacios</a></li>
+        <li><a href="#preguntas" class="hover:text-textMain transition-colors">Preguntas</a></li>
+        <li><a href="#opiniones" class="hover:text-textMain transition-colors">Opiniones</a></li>
+        <li><a href="#precios" class="hover:text-textMain transition-colors">Precios</a></li>
+      </ul>
+
+      <!-- Botón menú móvil -->
+      <button type="button" class="md:hidden text-muted hover:text-textMain p-2 rounded-pill" aria-label="Abrir menú">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <!-- PORTADA HERO -->
+  <main>
+    <section id="inicio" class="bg-bg py-24 md:py-32 px-6">
+      
+      <!-- Contenido centrado -->
+      <div class="max-w-3xl mx-auto text-center">
+        
+        <!-- Título principal -->
+        <h1 class="text-4xl sm:text-5xl md:text-[54px] font-bold tracking-tight leading-[1.15]">
+          <span class="block text-accent">Espacios que impulsan</span>
+          <span class="block text-textMain mt-1">tu forma de trabajar</span>
+        </h1>
+
+        <!-- Subtítulo -->
+        <p class="mt-6 text-sm sm:text-base font-normal text-muted max-w-lg mx-auto leading-relaxed">
+          Escritorios, oficinas y salas listas para que tu equipo se concentre, se reúna y crezca sin preocuparse por nada más.
+        </p>
+
+        <!-- Formulario con radio píldora (999px) y --color-surface -->
+        <form action="#" method="POST" novalidate class="mt-9 flex flex-col sm:flex-row items-center justify-center gap-3 max-w-md mx-auto">
+          <label for="email-cta" class="sr-only">Correo electrónico</label>
+          <input
+            id="email-cta"
+            name="email"
+            type="email"
+            required
+            placeholder="tucorreo@ejemplo.com"
+            class="w-full sm:w-64 px-5 py-3 rounded-pill bg-surface border border-white/10 text-sm font-normal text-textMain placeholder:text-muted focus:outline-none focus:border-accent transition"
+          />
+          <button
+            type="submit"
+            class="w-full sm:w-auto px-6 py-3 rounded-pill bg-accent hover:brightness-105 text-onAccent font-semibold text-sm transition cursor-pointer"
+          >
+            Reservar visita
+          </button>
+        </form>
+
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
